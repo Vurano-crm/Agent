@@ -28,7 +28,30 @@ src/brain/           Kontext-Aufbau: Brain-Daten → Agenten-Prompt
 supabase/migrations/ Datenbank-Schema (Brain, Rollen, Läufe, Feedback)
 ```
 
+## Betrieb
+
+TypeScript, Node ≥ 20. Ausführungs-Engine, Brain-Anbindung (Supabase) und
+Freigabe-Queue (`agent_runs`) sind implementiert; die Mail-Anbindung ist ein
+Mock. Alles läuft ohne Netz und ohne API-Key mit austauschbaren
+In-Memory-/Heuristik-Implementierungen.
+
+```
+npm install
+npm run e2e        # Support-Vorsortierung Ende-zu-Ende, mit Invarianten-Checks
+npm run agent run  # Einmaliger Lauf; legt Läufe als pending_approval an
+npm run typecheck
+```
+
+Konfiguration über `.env` (siehe `.env.example`):
+
+- `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY` gesetzt → echtes Brain und
+  persistente Läufe in `agent_runs`; sonst In-Memory (seed: Demo-Mandant).
+- `ANTHROPIC_API_KEY` gesetzt → echtes Modell; sonst deterministische Heuristik.
+
+Brain-Seed für den Demo-Mandanten: `supabase/migrations/0002_seed_demo.sql`.
+
 ## Status
 
-Grundgerüst. Nächste Schritte: Supabase-Projekt anlegen, Migration einspielen,
-ersten Agenten (Support-Vorsortierung) gegen echte Postfächer testen.
+Welle 1 lauffähig: Support-Vorsortierung. Nächste Schritte: echten Mail-Adapter
+statt Mock, RLS-Policies mit Auth-Konzept, Feedback-Schleife
+(`feedback_entries` → `knowledge_entries`).

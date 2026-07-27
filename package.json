@@ -1,0 +1,28 @@
+{
+  "name": "vurano-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Digitale Mitarbeiter für die Vurano-Plattform — Ausführungs-Engine, Brain-Anbindung, Freigabe-Queue.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "e2e": "tsx src/e2e.ts",
+    "agent": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.3",
+    "@supabase/supabase-js": "^2.45.4",
+    "dotenv": "^16.4.5",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.7.4",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  }
+}
