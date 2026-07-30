@@ -9,7 +9,7 @@ tags: [template]
 ---
 type: produkt
 tags: [produkt]
-status: gelistet | test | ausgelistet
+status: idee | geplant | am markt | eingestellt
 ---
 ```
 
@@ -17,18 +17,21 @@ status: gelistet | test | ausgelistet
 
 | Feld | Wert |
 |---|---|
-| Erzeuger | → [[Partner & Lieferanten]] |
-| Kategorie | Sekt / Champagner / Crémant / Wein |
-| Geschmacksstufe | brut nature / extra brut / brut / … |
-| Verfahren | Flaschengärung / Charmat |
-| Rebsorten | |
-| EK / VK Flasche / VK Glas | |
-| Einsatz | Ausschank / Verkauf / Tasting |
+| Kurzbeschreibung | |
+| Zielgruppe | → [[Zielgruppen]] |
+| Nutzen / Funktion | |
+| Varianten | |
+| Preis / Kalkulation | |
+| Herstellung / Erbringung | → [[Partner]] |
 
-## Verkostungsnotiz
+## Eigenschaften im Detail
+
+→ Raster aus [[Produkteigenschaften]] ausfüllen.
+
+## Story / Vermarktung
 
 -
 
-## Story für Tasting & Social Media
+## Offene Punkte
 
--
+- [ ]

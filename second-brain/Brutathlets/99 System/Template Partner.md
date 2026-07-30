@@ -17,12 +17,11 @@ status: angebahnt | aktiv | pausiert
 
 | Feld | Wert |
 |---|---|
-| Unternehmen | |
-| Rolle für uns | Lieferant / Kooperationspartner / Veranstalter |
+| Organisation | |
+| Rolle für uns | |
 | Ansprechpartner | Name, Funktion, E-Mail, Telefon |
-| Kundennummer | |
-| Konditionen | EK, Staffeln, Zahlungsziel |
-| Logistik | Abholung/Lieferung, Zeiten, Mindestmengen |
+| Konditionen | |
+| Vereinbarungen | |
 
 ## Historie
 

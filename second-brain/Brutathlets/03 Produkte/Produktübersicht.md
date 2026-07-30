@@ -1,37 +1,26 @@
 ---
 type: produkt
-tags: [brutathlets, produkt]
+tags: [brutathlets, produkt, offen]
 updated: 2026-07-30
 ---
 
 # Produktübersicht
 
-## Sortiment (aus Bestellungen & Partnerkorrespondenz belegt)
+> Für jedes Produkt eine eigene Notiz mit [[Template Produkt]] anlegen und hier verlinken.
 
-### Sekt
+## Sortiment / Leistungsangebot
 
-| Produkt | Erzeuger | Anmerkung |
-|---|---|---|
-| Kessler Brut | Kessler Sekt (Esslingen) | Kernprodukt im Ausschank |
-| Kessler Jägergrün | Kessler Sekt | |
-| Kessler Hochgewächs | Kessler Sekt | Premium-Linie |
-| Schloss Vaux Sortiment | Schloss Vaux (Eltville) | Konditionen für Gastronomie/Fachhandel liegen vor (Feb 2026) |
+| Produkt/Leistung | Status | Kurzbeschreibung | Notiz |
+|---|---|---|---|
+| ➤ | Idee / geplant / am Markt | ➤ | [[ ]] |
+| ➤ | | | |
 
-### Wein
+## Produktlogik
 
-| Produkt | Erzeuger | Anmerkung |
-|---|---|---|
-| Weinauswahl Straßenfest | Weingut Herzog von Württemberg (Schloss Monrepos, Ludwigsburg) | Angebot + Gesamtpreisliste liegen vor (Juni 2026) |
-| Rotweine (Baden) | Weingut Fritz Wassmer | Weinprobe/Zusammenarbeit angebahnt |
-
-### Champagner
-
-- ⚠️ Champagner-Sortiment dokumentieren (Website positioniert uns als „mobile champagneria" — welche Häuser/Cuvées schenken wir aus?).
-
-## Eigenprodukt Brutathlets
-
-- ⚠️ Falls Brutathlets ein eigenes Produkt wird (eigene Cuvée / Private Label): Partner-Kellerei, Rezeptur, Ausstattung und Kalkulation hier dokumentieren → [[Produkteigenschaften]].
+- **Kernprodukt**: ➤ Womit verdienen wir (zuerst) Geld?
+- **Einstiegsprodukt**: ➤ Womit lernen Kunden uns kennen?
+- **Ausbaustufen**: ➤ Was kommt später dazu?
 
 ## Verknüpft
 
-[[Produkteigenschaften]] · [[Pakete & Angebote]] · [[Partner & Lieferanten]]
+[[Produkteigenschaften]] · [[Zielgruppen]] · [[Partner]]

@@ -5,7 +5,6 @@ tags: [template]
 
 # Meeting-Notiz — {{Titel}}
 
----
 Kopiervorlage (Frontmatter für neue Notiz):
 
 ```yaml

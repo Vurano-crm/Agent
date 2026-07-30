@@ -6,23 +6,26 @@ updated: 2026-07-30
 
 # Tonalität & Auftritt
 
-## Tonalität (Entwurf)
+## Tonalität
 
-- **Sprache**: locker, direkt, mit Augenzwinkern — aber immer kompetent. „Wir" statt „man". Duzen auf Social Media und bei Privatkunden; Siezen im B2B-Erstkontakt (gelebte Praxis in der Korrespondenz).
-- **Haltung**: selbstbewusst, sportlich („Athleten"), nie versnobt. Premium heißt bei uns Sorgfalt, nicht Distanz.
-- **No-Gos**: Fachsimpelei ohne Einladung, Discounter-Vokabular („billig", „Aktion"), übertriebene Superlative.
+- **Sprache**: ➤ Duzen oder Siezen? Locker oder seriös? Welche Wörter gehören zu uns?
+- **Haltung**: ➤ Wie treten wir auf (selbstbewusst, verspielt, kompromisslos, …)?
+- **No-Gos**: ➤ Was sagen/schreiben wir nie?
 
 ## Visueller Auftritt
 
-- ⚠️ Logo Brutathlets: noch nicht dokumentiert — Datei hier ablegen bzw. verlinken.
-- Bestehender Feine-Jungs-Auftritt: Website-Favicon nutzt **Orange (#F45D00)** auf Weiß — prüfen, ob Brutathlets die Farbwelt erbt oder eine eigene bekommt.
-- ⚠️ Typografie, Bildsprache (Sport-/Wettkampfmotive? Champagneria-Ästhetik?), Merch-Konzept (Trikots? Startnummern?) definieren.
+- **Logo**: ➤ Datei hier ablegen oder verlinken.
+- **Farben**: ➤ Primär-/Sekundärfarben mit Hex-Codes.
+- **Typografie**: ➤ Schriften für Headline und Fließtext.
+- **Bildsprache**: ➤ Welche Motive, welcher Stil?
 
 ## Naming-Regeln
 
-- Schreibweise einheitlich verwenden, sobald final entschieden (→ [[Offene Punkte]]).
-- Im Fließtext: „Brutathlets" ohne Artikel als Marke; „die Brutathlets" für das Team.
+- Schreibweise: ➤ final festlegen (Brutathlets / BrutAthlets / …) und konsequent verwenden.
+- ➤ Regeln für Produkt-/Formatnamen (folgen sie einem Schema?).
 
-## Kanäle
+## Assets & Vorlagen
 
-→ [[Kanäle]] (Instagram @feinejungs, Website, Events)
+> ➤ Ablageort für Logo-Dateien, Social-Media-Templates etc. verlinken (Drive/Canva/Repo).
+
+[[Markenkern]] · [[Kanäle]]

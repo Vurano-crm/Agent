@@ -6,26 +6,27 @@ updated: 2026-07-30
 
 # Offene Punkte
 
-> Sammelstelle für alles, was noch entschieden, bestätigt oder ergänzt werden muss. Erledigtes abhaken und in die jeweilige Notiz übertragen.
+> Die Kernfragen, deren Antworten den Vault befüllen. Erledigtes abhaken und in die jeweilige Notiz übertragen.
+
+## Unternehmen
+
+- [ ] Was genau macht Brutathlets? (Produkt, Dienstleistung, Plattform, Community …) → [[Was Brutathlets macht]]
+- [ ] Wer steht dahinter? (Gründer, Team, Rollen, Rechtsform) → [[Wer wir sind]]
+- [ ] Warum gibt es Brutathlets? (Gründungsidee, Problem, das gelöst wird) → [[Mission, Vision & Werte]]
 
 ## Marke
 
-- [ ] **Markendefinition bestätigen**: Ist Brutathlets (a) der Markenname der mobilen Champagneria, (b) eine eigene Produktmarke (z. B. eigener Sekt/eigene Cuvée) oder (c) ein Community-/Team-Name? → [[Markenkern Brutathlets]]
-- [ ] Schreibweise final festlegen (Brutathlets / BrutAthlets / Brut Athlets) und Domain sichern (brutathlets.de war am 2026-07-30 nicht erreichbar/registriert).
+- [ ] Woher kommt der Name „Brutathlets" und wofür steht er? → [[Markenkern]]
+- [ ] Schreibweise final festlegen und Domain/Handles sichern (brutathlets.de war am 2026-07-30 nicht registriert).
 - [ ] Logo, Farben, Schriften dokumentieren → [[Tonalität & Auftritt]]
-- [ ] Markenrechtliche Prüfung (DPMA-Recherche, ggf. Anmeldung).
 
 ## Produkte
 
-- [ ] Eigenes Produkt (eigener Brut?) — Rezeptur/Lieferant/Abfüller klären → [[Produkteigenschaften]]
-- [ ] Preisliste finalisieren und hinterlegen → [[Pakete & Angebote]]
+- [ ] Welche Produkte/Leistungen gibt es (oder sind geplant)? → [[Produktübersicht]]
+- [ ] Zentrale Produkteigenschaften je Produkt erfassen → [[Produkteigenschaften]]
 
-## Strategie
+## Ziele & Markt
 
-- [ ] Jahresziele quantifizieren (Umsatz, Events, Follower) → [[Ziele 2026]]
-- [ ] Entscheidung Ladenfläche/fester Standort (Stuttgart war 2026 kurzfristig gescheitert) → [[Roadmap]]
-
-## Sonstiges
-
-- [ ] Website-Unterseite oder eigene Landingpage für Brutathlets?
-- [ ] Verhältnis Feine Jungs GmbH ↔ Brutathlets sauber definieren (Marke der GmbH? Eigene Gesellschaft?)
+- [ ] Ziele kurzfristig (12 Monate) und langfristig (3–5 Jahre) festhalten → [[Ziele]]
+- [ ] Zielgruppe(n) beschreiben → [[Zielgruppen]]
+- [ ] Relevante Partner und Wettbewerber sammeln → [[Partner]] · [[Wettbewerb]]

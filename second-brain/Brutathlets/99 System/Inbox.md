@@ -10,5 +10,4 @@ updated: 2026-07-30
 
 ## Unsortiert
 
-- Idee: „Brut-Olympiade" — Tasting als Wettkampf-Format (passt zum Athleten-Motiv der Marke) #idee
-- Prüfen: Domain brutathlets.de war am 2026-07-30 nicht registriert/erreichbar → sichern? #offen
+- Domain brutathlets.de war am 2026-07-30 nicht registriert → sichern? #offen

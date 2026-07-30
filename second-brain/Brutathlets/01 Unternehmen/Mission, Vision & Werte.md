@@ -6,25 +6,23 @@ updated: 2026-07-30
 
 # Mission, Vision & Werte
 
-> ⚠️ Arbeitsstand als Diskussionsgrundlage — aus dem tatsächlichen Handeln des Unternehmens abgeleitet, noch nicht offiziell beschlossen. Bitte redigieren und dann den `#offen`-Tag entfernen.
+## Mission — warum es uns gibt
 
-## Mission (Entwurf)
+> ➤ Ein Satz: Welches Problem lösen wir für wen — und wie?
 
-> Wir machen erstklassigen Sekt- und Champagnergenuss mobil: Als Brutathlets bringen wir Champagneria-Atmosphäre, ausgewählte Erzeuger und echtes Gastgebertum direkt zu den Menschen — auf ihre Feste, in ihre Firmen, zu ihren besonderen Momenten.
+## Vision — wo wir hinwollen
 
-## Vision (Entwurf)
+> ➤ Ein Satz: Wie sieht die Welt aus, wenn Brutathlets in 5 Jahren erfolgreich ist?
 
-> Brutathlets wird die bekannteste Marke für mobilen Premium-Sektgenuss im Süden Deutschlands — mit festen Partnerschaften zu den besten Kellereien, wiederkehrenden Formaten auf den großen Festen der Region und perspektivisch eigenen Produkten und Standorten.
+## Werte — wofür wir stehen
 
-## Werte (Entwurf)
+1. ➤
+2. ➤
+3. ➤
 
-1. **Genuss ohne Attitüde** — Premium-Qualität, aber nahbar und mit Humor (der Name ist Programm: Brut + Athleten).
-2. **Handschlagqualität** — verlässlich gegenüber Kunden, Partnern und Veranstaltern.
-3. **Qualität vor Menge** — kuratiertes Sortiment statt Vollsortiment.
-4. **Machermentalität** — anpacken, ausprobieren, schnell lernen; Events sind unser Training.
-5. **Regionalität & Partnerschaft** — wir wachsen mit unseren Erzeugern, nicht an ihnen vorbei.
+*Tipp: 3–5 Werte reichen. Jeder Wert bekommt einen Halbsatz, was er im Alltag konkret bedeutet — sonst bleibt er Deko.*
 
 ## Ableitungen
 
-- Ziele: [[Ziele 2026]]
-- Markenübersetzung: [[Markenkern Brutathlets]] · [[Tonalität & Auftritt]]
+- Ziele: [[Ziele]]
+- Markenübersetzung: [[Markenkern]] · [[Tonalität & Auftritt]]
